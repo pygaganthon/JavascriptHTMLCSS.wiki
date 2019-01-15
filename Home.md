@@ -1,6 +1,6 @@
 ### PlayerGame
 
-1. Score Counter
+##### Score Counter
 1. Set the winning score
 1. click on player1 button to add score to player1
 1. click on player2 button to add score to player2
