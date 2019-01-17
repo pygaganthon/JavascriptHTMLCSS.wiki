@@ -1,3 +1,18 @@
+### GuessColorGame
+
+1. Set the level (Easy or Hard)
+1. See the RGB value of color on top . (Red , Green , Blue)
+1. click on the color which matches it.
+1. If it is wrong, it will fade away.
+1. Continue selecting.
+1. If it is right, you won
+1. Click Play Again! to replay.
+1. click get New Colors to change all colors.
+
+![Hard Game layout](https://i.ibb.co/Xpz3dbG/Guess-Game-Hard.jpg)
+![Won Hard Game](https://i.ibb.co/sJZ2fQg/Guess-Game-Hard-Won.jpg)
+***
+
 ### PlayerGame
 
 ##### Score Counter
