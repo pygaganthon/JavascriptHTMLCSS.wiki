@@ -29,3 +29,6 @@
 1. Continue adding scores of each till winning score is reached
 1. Winner player score turns green, otherwise red
 1. replay to play again
+
+### GuessColorGame
+
