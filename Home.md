@@ -30,5 +30,16 @@
 1. Winner player score turns green, otherwise red
 1. replay to play again
 
-### GuessColorGame
+
+***
+
+### TodoList
+1. 
+
+
+![delete an item](https://i.ibb.co/Dk6pmyH/todolist.png)
+![after dete](https://gyazo.com/cb26ab02238a6a2d572bd204382cdddd)
+![while adding](https://i.ibb.co/YXTCdqC/todolist-3.png)
+![after adding go to gym](https://i.gyazo.com/e006904fdf6b66945c10f52a7403ff94.png)
+![hiding add to to do list](https://i.gyazo.com/8a360907f189de93f9c432c6989a9809.png)
 
