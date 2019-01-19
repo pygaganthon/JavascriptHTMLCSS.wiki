@@ -14,7 +14,7 @@
 ![Easy Game layout](https://i.ibb.co/3rQW7zq/Guess-Game-Easy.jpg)
 ![Won Easy Game](https://i.ibb.co/NZxQRCX/Guess-Game-Easy-Won.jpg)
 
-## How to start
+ ## How to start
 1. Download the GuessColorGame folder.
 2. Open the colorguess.html file in Google Chrome Browser or any other browser.
 3. Follow the steps above.
