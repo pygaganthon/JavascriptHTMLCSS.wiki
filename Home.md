@@ -1,4 +1,4 @@
-### GuessColorGame
+## GuessColorGame
 
 1. Set the level (Easy or Hard)
 1. See the RGB value of color on top . (Red , Green , Blue)
@@ -14,13 +14,14 @@
 ![Easy Game layout](https://i.ibb.co/3rQW7zq/Guess-Game-Easy.jpg)
 ![Won Easy Game](https://i.ibb.co/NZxQRCX/Guess-Game-Easy-Won.jpg)
 
- ## How to start
+ ### How to start
 1. Download the GuessColorGame folder.
 2. Open the colorguess.html file in Google Chrome Browser or any other browser.
 3. Follow the steps above.
+
 ***
 
-### PlayerGame
+## PlayerGame
 
 ##### Score Counter
 1. Set the winning score
@@ -33,7 +34,7 @@
 
 ***
 
-### TodoList
+## TodoList
 1. Hover over item you want to delete. Click on bin button to remove it.
 2. Enter input in 'Add New Todo' space and press enter to add to list.
 3. If 'Add New Todo' is faded out , click on plus sign to see it else, click on plus sign again to fade it again.
